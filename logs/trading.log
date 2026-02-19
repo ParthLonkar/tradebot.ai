@@ -1,0 +1,32 @@
+2026-02-19 15:31:25,428 - INFO - Placing order: BTCUSDT BUY LIMIT 140.0
+2026-02-19 15:31:27,040 - ERROR - Error placing order: APIError(code=-4013): Price less than min price.
+2026-02-19 15:34:27,000 - INFO - Placing order: BTCUSDT BUY MARKET 10.0
+2026-02-19 15:34:27,223 - ERROR - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-19 15:34:37,803 - INFO - Placing order: BTCUSDT BUY MARKET 1.0
+2026-02-19 15:34:38,033 - INFO - Order response: {'orderId': 12387903611, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ1756ab681978dc9097574f', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '1.000', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771495477111}
+2026-02-19 15:39:13,036 - INFO - Placing order: BTCUSDT BUY LIMIT 1.0
+2026-02-19 15:39:14,808 - ERROR - Error placing order: APIError(code=-4013): Price less than min price.
+2026-02-19 15:39:37,846 - INFO - Placing order: BTCUSDT BUY LIMIT 0.9
+2026-02-19 15:39:38,161 - ERROR - Error placing order: APIError(code=-4013): Price less than min price.
+2026-02-19 15:39:50,273 - INFO - Placing order: BTCUSDT BUY LIMIT 5.0
+2026-02-19 15:39:50,546 - ERROR - Error placing order: APIError(code=-4013): Price less than min price.
+2026-02-19 15:40:53,124 - INFO - Placing order: BTCUSDT BUY LIMIT 5.0
+2026-02-19 15:40:53,352 - ERROR - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-19 15:41:03,511 - INFO - Placing order: BTCUSDT BUY LIMIT 1.0
+2026-02-19 15:41:03,760 - ERROR - Error placing order: APIError(code=-2019): Margin is insufficient.
+2026-02-19 15:42:54,669 - INFO - Placing order: BTCUSDT BUY LIMIT 0.001
+2026-02-19 15:42:54,969 - ERROR - Error placing order: APIError(code=-4013): Price less than min price.
+2026-02-19 15:43:03,874 - INFO - Placing order: BTCUSDT BUY LIMIT 0.01
+2026-02-19 15:43:04,090 - ERROR - Error placing order: APIError(code=-4013): Price less than min price.
+2026-02-19 15:43:08,832 - INFO - Placing order: BTCUSDT BUY LIMIT 0.01
+2026-02-19 15:43:09,057 - ERROR - Error placing order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 15:43:48,775 - INFO - Placing order: BTCUSDT BUY LIMIT 0.001
+2026-02-19 15:43:49,035 - ERROR - Error placing order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 15:45:12,077 - INFO - Placing order: BTCUSDT BUY LIMIT 0.03
+2026-02-19 15:45:12,291 - ERROR - Error placing order: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 15:45:31,170 - INFO - Placing order: BTCUSDT BUY LIMIT 0.03
+2026-02-19 15:45:31,436 - INFO - Order response: {'orderId': 12388089719, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJda01bc5e80a7e79f554e24', 'price': '45000.00', 'avgPrice': '0.00', 'origQty': '0.030', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771496130495}
+2026-02-19 15:52:01,347 - INFO - Placing order: BTCUSDT BUY MARKET 0.003
+2026-02-19 15:52:02,403 - INFO - Order response: {'orderId': 12388201074, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ605925fc06e3cc2c9c8638', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771496521421}
+2026-02-19 16:19:37,962 - INFO - Placing order: BTCUSDT BUY MARKET 0.003
+2026-02-19 16:19:39,142 - INFO - Order response: {'orderId': 12388700731, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7920c5eda98ca9941d443c', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771498178119}
